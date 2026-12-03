@@ -30,6 +30,13 @@ import shutil
 import subprocess
 import sys
 
+# Windows 콘솔 코드페이지(cp949)에서 한글이 깨지지 않게
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:  # noqa: BLE001
+    pass
+
 DEFAULT_REPO = r"E:\AMS_작업\homepage"
 REPO_URL = "https://github.com/pluto1754-prog/pluto1754-prog.github.io.git"
 BRAND_SET = ("BMW", "벤츠", "포르쉐", "아우디")
