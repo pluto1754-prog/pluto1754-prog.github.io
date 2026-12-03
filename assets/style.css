@@ -226,7 +226,7 @@ p{margin:0}
   display:flex;align-items:center;justify-content:center;
 }
 .modal-close:hover{background:rgba(17,20,25,.8)}
-.modal-photo{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--bg-alt)}
+.modal-photo{width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--bg-alt)}
 .modal-body{padding:30px 32px 38px}
 .modal-meta{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--muted);margin-bottom:12px}
 .modal-body h2{font-size:24px;font-weight:800;line-height:1.4}
