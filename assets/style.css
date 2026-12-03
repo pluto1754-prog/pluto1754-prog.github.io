@@ -57,7 +57,12 @@ p{margin:0}
 }
 .header-inner{display:flex;align-items:center;gap:28px;height:72px}
 .brand{display:flex;align-items:center;gap:14px;color:#fff;min-width:0}
-.brand img{width:118px;height:auto;border-radius:4px}
+.logotype{
+  font-size:21px;font-weight:300;letter-spacing:.12em;line-height:1;
+  white-space:nowrap;color:#fff;
+}
+.logotype b{font-weight:800;letter-spacing:-.02em}
+.logotype i{font-style:normal;color:var(--accent);font-weight:700;margin:0 2px}
 .brand-sub{font-size:12.5px;color:rgba(255,255,255,.62);letter-spacing:-.01em;white-space:nowrap}
 .nav{margin-left:auto;display:flex;gap:26px}
 .nav a{color:rgba(255,255,255,.78);font-size:14.5px;font-weight:500;position:relative;padding:4px 0}
@@ -249,7 +254,7 @@ p{margin:0}
   .section{padding:66px 0}
   .hero-inner{padding:64px 22px 56px}
   .brand-sub{display:none}
-  .brand img{width:104px}
+  .logotype{font-size:19px}
   .btn-call{font-size:13px;padding:9px 14px}
   .btn-call svg{display:none}
   .cards{grid-template-columns:1fr;gap:18px}
