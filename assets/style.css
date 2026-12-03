@@ -154,7 +154,7 @@ p{margin:0}
 .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .service{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px 28px}
 .service-icon{width:44px;height:44px;border-radius:12px;background:#fdecee;color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
-.service-icon svg{width:22px;height:22px;fill:currentColor}
+.service-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .service h3{font-size:17px;font-weight:700;margin-bottom:9px}
 .service p{font-size:14px;color:var(--muted);line-height:1.72}
 
