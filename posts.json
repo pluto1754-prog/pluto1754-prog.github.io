@@ -1,7 +1,59 @@
 {
   "site": "AMS팩토리",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "posts": [
+    {
+      "id": "bmw-x5-power-tailgate-20261207",
+      "date": "2026-12-07",
+      "brand": "BMW",
+      "model": "X5",
+      "title": "BMW X5 전동트렁크 시공 후기",
+      "summary": "BMW X5에 전동트렁크를 적용했습니다. 트렁크 도어 안쪽에 있는 버튼으로 문을 닫을 수 있습니다.",
+      "works": [
+        "전동트렁크 적용"
+      ],
+      "body": "BMW X5에 전동트렁크를 적용했습니다. 트렁크 도어 안쪽에 있는 버튼으로 문을 닫을 수 있습니다.\n\n하남 AMS팩토리 010-9755-7178",
+      "photos": [
+        {
+          "src": "assets/posts/bmw-x5-power-tailgate-20261207-01.jpg",
+          "alt": "트렁크 적재 공간"
+        },
+        {
+          "src": "assets/posts/bmw-x5-power-tailgate-20261207-02.jpg",
+          "alt": "트렁크 도어 안쪽"
+        },
+        {
+          "src": "assets/posts/bmw-x5-power-tailgate-20261207-03.jpg",
+          "alt": "전동 닫힘 버튼"
+        }
+      ]
+    },
+    {
+      "id": "benz-e-class-ventilated-seat-20261207",
+      "date": "2026-12-07",
+      "brand": "벤츠",
+      "model": "E클래스",
+      "title": "벤츠 E클래스 통풍시트 시공 후기",
+      "summary": "벤츠 E클래스에 통풍시트를 적용했습니다. 도어 쪽 버튼으로 통풍을 조작하고 표시등에서 작동 상태를 확인할 수 있습니다.",
+      "works": [
+        "통풍시트 적용"
+      ],
+      "body": "벤츠 E클래스에 통풍시트를 적용했습니다. 도어 쪽 버튼으로 통풍을 조작하고 표시등에서 작동 상태를 확인할 수 있습니다.\n\n하남 AMS팩토리 010-9755-7178",
+      "photos": [
+        {
+          "src": "assets/posts/benz-e-class-ventilated-seat-20261207-01.jpg",
+          "alt": "시트 표면과 착좌부"
+        },
+        {
+          "src": "assets/posts/benz-e-class-ventilated-seat-20261207-02.jpg",
+          "alt": "도어 측 시트 조작부"
+        },
+        {
+          "src": "assets/posts/benz-e-class-ventilated-seat-20261207-03.jpg",
+          "alt": "통풍 작동 표시등"
+        }
+      ]
+    },
     {
       "id": "bmw-f45-carplay-20261206",
       "date": "2026-12-06",
@@ -9,7 +61,9 @@
       "model": "F45 액티브 투어러",
       "title": "BMW F45 액티브 투어러 카플레이 시공",
       "summary": "BMW F45 액티브 투어러에 애플 카플레이를 적용했습니다.",
-      "works": ["애플 카플레이 적용"],
+      "works": [
+        "애플 카플레이 적용"
+      ],
       "body": "BMW F45 액티브 투어러에 애플 카플레이를 적용했습니다. 시공 후에는 차량 화면에서 아이폰의 지도와 음악 앱을 사용할 수 있습니다.",
       "photos": []
     },
@@ -20,7 +74,9 @@
       "model": "마칸",
       "title": "포르쉐 마칸 드라이브뷰 시공",
       "summary": "포르쉐 마칸에 차량 주변을 화면으로 볼 수 있는 드라이브뷰를 장착했습니다.",
-      "works": ["드라이브뷰 장착"],
+      "works": [
+        "드라이브뷰 장착"
+      ],
       "body": "포르쉐 마칸에 드라이브뷰를 장착했습니다. 주차할 때 차량 주변 공간을 화면으로 살펴볼 수 있습니다.",
       "photos": []
     },
