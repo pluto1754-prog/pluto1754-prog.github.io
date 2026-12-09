@@ -281,3 +281,38 @@ p{margin:0}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* ---------- parts store (coupang) ---------- */
+.store-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.p-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.p-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d5d8de}
+.p-thumb{aspect-ratio:1/1;background:#fff;border-bottom:1px solid var(--line);overflow:hidden}
+.p-thumb img{width:100%;height:100%;object-fit:cover}
+.p-body{padding:15px 16px 17px;display:flex;flex-direction:column;gap:7px;flex:1}
+.p-tag{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:0;color:var(--accent-dark);background:#fdecee;border-radius:6px;padding:2px 8px}
+.p-name{
+  font-size:13.5px;font-weight:600;line-height:1.45;color:var(--ink-2);
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+}
+.p-price{margin-top:auto;padding-top:6px;font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.p-price span{font-size:13px;font-weight:600;margin-left:1px}
+.store-cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:36px}
+.store-note{margin-top:14px;text-align:center;color:var(--muted);font-size:13px;line-height:1.6}
+
+@media (max-width:980px){
+  .store-grid{grid-template-columns:repeat(3,1fr);gap:16px}
+}
+@media (max-width:640px){
+  .store-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .p-body{padding:12px 12px 14px}
+  .p-name{font-size:12.5px;-webkit-line-clamp:3}
+  .p-tag{font-size:11px}
+  .p-price{font-size:15px}
+  .store-cta{flex-direction:column;align-items:stretch;margin-top:28px}
+  .store-cta .btn{width:100%}
+  .store-note{font-size:12.5px}
+}
