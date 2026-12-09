@@ -282,6 +282,11 @@ p{margin:0}
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 
+@media (max-width:1100px){
+  .brand-sub{display:none}
+  .nav{gap:20px}
+}
+
 /* ---------- parts store (coupang) ---------- */
 .store-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .p-card{
