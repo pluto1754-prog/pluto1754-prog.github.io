@@ -155,6 +155,11 @@
       render();
     })
     .catch(function () {
+      if (cardsEl.querySelector(".card")) {
+        emptyEl.hidden = false;
+        emptyEl.textContent = "최신 시공 후기를 불러오지 못해 대표 시공만 표시하고 있습니다. 카톡으로 최근 작업을 문의해 주세요.";
+        return;
+      }
       cardsEl.innerHTML = "";
       emptyEl.hidden = false;
       emptyEl.textContent = "시공 후기를 불러오지 못했습니다. 카톡으로 최근 작업을 문의해 주세요.";
